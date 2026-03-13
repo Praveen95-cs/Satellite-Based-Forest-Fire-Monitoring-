@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.DS_Store
+Thumbs.db
+
+# Data/model artifacts
+data/firms_with_predictions.csv
+data/firms_spread_predictions.csv
+models/*.pkl
+reports/*.pdf
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+
